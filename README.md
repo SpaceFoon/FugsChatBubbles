@@ -165,6 +165,10 @@ The harness uses the installation's Chromium, Pixi, GameFont, Bitmap, Window_Bas
 
 See [CHANGELOG.md](CHANGELOG.md) and [BUGS.md](BUGS.md) for the fix record.
 
+## Support development
+
+This plugin is open source. If it saves you time, you can support ongoing work through [GitHub Sponsors](https://github.com/sponsors/SpaceFoon).
+
 ## License and credit
 
 GNU GPL-3.0; see [LICENSE](LICENSE). Credit Fugahagen if you wish.
