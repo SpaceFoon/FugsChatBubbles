@@ -169,6 +169,8 @@ See [CHANGELOG.md](CHANGELOG.md) and [BUGS.md](BUGS.md) for the fix record.
 
 This plugin is open source. If it saves you time, you can support ongoing work through [GitHub Sponsors](https://github.com/sponsors/SpaceFoon).
 
+Monthly members can also join on [Patreon](https://www.patreon.com/SpaceFoon) to vote on upcoming plugin work and get early builds, depending on tier.
+
 ## License and credit
 
 GNU GPL-3.0; see [LICENSE](LICENSE). Credit Fugahagen if you wish.
