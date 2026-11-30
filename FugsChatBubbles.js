@@ -394,14 +394,14 @@
  * Terms of Use
  * ============================================================================
  *
- * See the repository LICENSE for GNU GPL-3.0 terms covering use, modification, and redistribution.
+ * MIT License. See the repository LICENSE.
  *
  * ============================================================================
- * License: GNU General Public License v3.0
+ * License: The MIT License
  * ============================================================================
  *
- * Copyright 2024 Fugahagen
- * This plugin is released under the terms in the repository LICENSE.
+ * Copyright (c) 2026 SpaceFoon
+ * This plugin is released under the MIT license. See the LICENSE file.
    *
  * ============================================================================
  * Credits
@@ -1031,13 +1031,9 @@
  * ============================================================================
  * License: The MIT License
  * ============================================================================
- *
- * Copyright 2024 Fugahagen
- * This plugin is released under MIT license.
- * http://opensource.org/licenses/mit-license.php
- * If you violate the license agreement your mother will
- * die in her sleep tonight
- * die in her sleep tonight! All protections nulled!
+ * Copyright (c) 2026 SpaceFoon
+ * This plugin is released under the MIT license. See the LICENSE file.
+ * https://opensource.org/license/mit
  *
  * ============================================================================
 
