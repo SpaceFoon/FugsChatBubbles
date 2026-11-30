@@ -1,6 +1,6 @@
 # Fugs Chatter and Speech Bubbles
 
-**Version:** 1.1.0 · **Engines:** RPG Maker MV / MZ · **License:** [GNU GPL-3.0](LICENSE)
+**Version:** 1.1.0 · **Engines:** RPG Maker MV / MZ · **License:** [MIT](LICENSE)
 
 Requires RPG Maker MV 1.6.1 or newer, or MZ. MV 1.6.1 updated NW.js to support ES2017. Existing games must have the matching updated runtime/core files in the game project; updating the editor alone does not update an older game's files. MV runtime verified. MZ command adapters are tested; a complete MZ runtime playtest is still required.
 
@@ -171,4 +171,4 @@ This plugin is open source. If it saves you time, you can support ongoing work t
 
 ## License and credit
 
-GNU GPL-3.0; see [LICENSE](LICENSE). Credit Fugahagen if you wish.
+MIT; see [LICENSE](LICENSE). Credit Fugahagen if you wish.
